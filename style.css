@@ -1,0 +1,225 @@
+:root {
+  --primary-color: #2c221e;
+  --accent-color: #d97736;
+  --bg-color: #fbf9f6;
+  --white: #ffffff;
+  --gray-light: #e5e5e5;
+  --font-main: "segoe UI", Tahoma, Geneva, verdana, sans-serif;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: var(--font-main);
+  background-color: var(--bg-color);
+  color: var(--primary-color);
+  line-height: 1.6;
+}
+
+.hero-section {
+  position: relative;
+  height: 100vh;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.6)),
+    url('images/montkorhogo.jpg') no-repeat center center/cover;
+  color: var(--white);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 2rem 5%;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo {
+  font-weight: bold;
+  font-size: 1, 5rem;
+  letter-spacing: 2px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.logo.dot {
+  width: 10px;
+  height: 10px;
+  background-color: var(--accent-color);
+  border-radius: 50%;
+  display: inline-block;
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+.nav-links a {
+  color: var(--white);
+  text-decoration: none;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  transition: color 0.3s ease;
+}
+.nav-links a:hover {
+  color: var(--accent-color);
+}
+
+.slider-indicator {
+  display: flex;
+  gap: 1rem;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+.slider-indicator .num {
+  opacity: 0.5;
+  cursor: pointer;
+  transition: opacity 0.3s;
+}
+.slider-indicator.num.active {
+  opacity: 1;
+  color: var(--accent-color);
+  border-bottom: 2px solid var(--accent-color);
+}
+
+.hero-footer-info {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)) 150px;
+  gap: 2rem;
+  align-items: end;
+  padding-bottom: 2rem;
+}
+.info-block {
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+.swipe-text {
+  font-weight: bold;
+  letter-spacing: 2px;
+  color: var(--accent-color);
+  cursor: pointer;
+}
+.recommendation-section {
+  padding: 5rem;
+}
+.sub-title {
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 2px;
+  color: var(--accent-color);
+  margin-bottom: 0.5rem;
+}
+.main-title {
+  font-size: 2.5rem;
+  text-transform: uppercase;
+  margin-bottom: 3rem;
+}
+.destination-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+.destination-card,
+.destination-grid > div {
+  height: 350px;
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3 ease;
+}
+.destination-card:hover {
+  transform: translateY(-8px);
+}
+.card-waraniene {
+  background: url('images/tisserant.jpg') center/cover;
+}
+.card-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 2rem;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+  color: var(--white);
+}
+.rank {
+  background-color: var(--accent-color);
+  padding: O.2rem 0.6rem;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  border-radius: 4px;
+  font-weight: bold;
+}
+.location-name {
+  font-size: 1.25rem;
+  margin-top: 0.5rem;
+}
+.card-koni {
+  background: url('images/konivillage.jpg' ) center/cover;
+}
+.card-fakaha {
+  background: url('images/toiledefakaha.jpg') center/cover;
+}
+.card-mont {
+  background: url('images/mont.jpg') center/cover;
+}
+.experience-section {
+  background-color: var(--accent-color);
+  color: var(--white);
+  padding: 5rem 5%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+.experience-left h2 {
+  font-size: 2.5rem;
+  line-height: 1.2;
+  margin-bottom: 2rem;
+}
+.play-video-btn {
+  background-color: var(--accent-color);
+  color: var(--white);
+  border: none;
+  padding: 1rem 2rem;
+  font-size: 1rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  border-radius: 30px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  transition: background 0.3s;
+}
+.play-video-btn:hover {
+  background-color: #c06328;
+}
+
+.play-icon {
+  width: 0;
+  height: 0;
+  border-top: 6px solid transparent;
+  border-bottom: 6px solid transparent;
+  border-left: 10px var(--white);
+}
+.experience-rigth p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  opacity: 0.9;
+}
+@media (max-width768px) {
+  .experience-section {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  .hero-footer-info {
+    grid-template-columns: 1fr;
+  }
+  .nav-links {
+    display: none;
+  }
+}
